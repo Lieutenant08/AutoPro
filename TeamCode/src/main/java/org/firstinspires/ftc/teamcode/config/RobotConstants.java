@@ -1,17 +1,14 @@
 package org.firstinspires.ftc.teamcode.config;
 
-import com.acmerobotics.dashboard.config.Config;
 
 /** Tunable values, editable live from FTC Dashboard. */
 public final class RobotConstants {
     private RobotConstants() {}
 
-    @Config("Intake")
     public static class Intake {
         public static double INTAKE_POWER = 1;
     }
 
-    @Config("Transfer")
     public static class Transfer {
         public static double TRANSFER_POWER = 1;
 
@@ -19,7 +16,6 @@ public final class RobotConstants {
         public static double REAR_SERVO_POWER = 1;
     }
 
-    @Config("Outtake")
     public static class Outtake {
         /** Default roller speeds. 4800 / 6000 give the old 0.8 / 1.0 powers with the values below. */
         public static double FRONT_TARGET_RPM = 4800;

@@ -16,4 +16,5 @@ public final class HardwareNames {
     public static final String OUTTAKE_FRONT = "of";
     public static final String OUTTAKE_BACK  = "ob";
     public static final String BLOCKER = "blk";
+    public static final String PINPOINT = "pi";
 }
